@@ -1,3 +1,8 @@
+layout: page
+title: "games"
+permalink: /games
+
+
 <!DOCTYPE html>
 <html lang="en">
 
